@@ -1,0 +1,264 @@
+{
+  "holdout": {
+    "models": {
+      "R0": {
+        "samples": 1000,
+        "em": 0.39,
+        "f1": 0.47403794865265453,
+        "format_valid": 0.991,
+        "tag_format": 0.016,
+        "truncated": 0.0,
+        "generated_tokens": 5.472,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "direct_short_answer": 975,
+          "answer_tag": 16,
+          "invalid": 9
+        },
+        "empty_answer_count": 9
+      },
+      "R1": {
+        "samples": 1000,
+        "em": 0.406,
+        "f1": 0.49751832611832597,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 9.899,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 1000
+        },
+        "empty_answer_count": 0
+      },
+      "R2": {
+        "samples": 1000,
+        "em": 0.415,
+        "f1": 0.506997113997114,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 10.092,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 1000
+        },
+        "empty_answer_count": 0
+      },
+      "C1": {
+        "samples": 1000,
+        "em": 0.411,
+        "f1": 0.49878766233766225,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 9.869,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 1000
+        },
+        "empty_answer_count": 0
+      }
+    },
+    "paired_changes": {
+      "R0_to_R1": {
+        "fixed": 61,
+        "broken": 45,
+        "em_difference": 0.016000000000000014,
+        "em_difference_95ci": [
+          -0.004,
+          0.036
+        ]
+      },
+      "R1_to_R2": {
+        "fixed": 32,
+        "broken": 23,
+        "em_difference": 0.008999999999999952,
+        "em_difference_95ci": [
+          -0.005,
+          0.024
+        ]
+      },
+      "R1_to_C1": {
+        "fixed": 21,
+        "broken": 16,
+        "em_difference": 0.004999999999999949,
+        "em_difference_95ci": [
+          -0.007,
+          0.017
+        ]
+      },
+      "C1_to_R2": {
+        "fixed": 29,
+        "broken": 25,
+        "em_difference": 0.0040000000000000036,
+        "em_difference_95ci": [
+          -0.01,
+          0.019
+        ]
+      }
+    },
+    "samples_identical_across_models": true,
+    "evidence_identical_across_models": true,
+    "generation_settings": {
+      "seed": 42,
+      "max_length": 2048,
+      "max_new_tokens": 256,
+      "generation_batch_size": 8,
+      "parser_version": "answer-tag-or-single-direct-short-line-v1",
+      "prompt_version": "fixed-visible-reader-v1"
+    }
+  },
+  "historical_regression": {
+    "models": {
+      "R0": {
+        "samples": 480,
+        "em": 0.40625,
+        "f1": 0.4877114280055458,
+        "format_valid": 0.9979166666666667,
+        "tag_format": 0.0,
+        "truncated": 0.0,
+        "generated_tokens": 5.63125,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "direct_short_answer": 479,
+          "invalid": 1
+        },
+        "empty_answer_count": 1
+      },
+      "R1": {
+        "samples": 480,
+        "em": 0.4166666666666667,
+        "f1": 0.49157091750841775,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 9.845833333333333,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 480
+        },
+        "empty_answer_count": 0
+      },
+      "R2": {
+        "samples": 480,
+        "em": 0.4354166666666667,
+        "f1": 0.5148031169538523,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 10.039583333333333,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 480
+        },
+        "empty_answer_count": 0
+      },
+      "C1": {
+        "samples": 480,
+        "em": 0.4375,
+        "f1": 0.5118578042328045,
+        "format_valid": 1.0,
+        "tag_format": 1.0,
+        "truncated": 0.0,
+        "generated_tokens": 9.827083333333333,
+        "precision": "BF16",
+        "max_new_tokens": 256,
+        "do_sample": false,
+        "parser_version": "answer-tag-or-single-direct-short-line-v1",
+        "parse_method_counts": {
+          "answer_tag": 480
+        },
+        "empty_answer_count": 0
+      }
+    },
+    "paired_changes": {
+      "R0_to_R1": {
+        "fixed": 26,
+        "broken": 21,
+        "em_difference": 0.010416666666666685,
+        "em_difference_95ci": [
+          -0.016666666666666666,
+          0.0375
+        ]
+      },
+      "R1_to_R2": {
+        "fixed": 16,
+        "broken": 7,
+        "em_difference": 0.01874999999999999,
+        "em_difference_95ci": [
+          0.0,
+          0.03958333333333333
+        ]
+      },
+      "R1_to_C1": {
+        "fixed": 18,
+        "broken": 8,
+        "em_difference": 0.020833333333333315,
+        "em_difference_95ci": [
+          0.0,
+          0.041666666666666664
+        ]
+      },
+      "C1_to_R2": {
+        "fixed": 16,
+        "broken": 17,
+        "em_difference": -0.002083333333333326,
+        "em_difference_95ci": [
+          -0.025,
+          0.020833333333333332
+        ]
+      }
+    },
+    "samples_identical_across_models": true,
+    "evidence_identical_across_models": true,
+    "generation_settings": {
+      "seed": 42,
+      "max_length": 2048,
+      "max_new_tokens": 256,
+      "generation_batch_size": 8,
+      "parser_version": "answer-tag-or-single-direct-short-line-v1",
+      "prompt_version": "fixed-visible-reader-v1"
+    }
+  },
+  "exposure_and_scope": {
+    "holdout": "Original A1 training source, excluded from this round's additional alignment and dev selection",
+    "historical_regression": "480 test questions previously evaluated multiple times and analyzed, with fixed step1005/budget2 visible observations",
+    "new_unseen_evidence_set": false,
+    "seed": 42,
+    "c1_completed": true,
+    "additional_correct_answer_exposure_confound_examined": true,
+    "citation_refusal_or_tool_capability_claims": false,
+    "methods": "Upstream Search-R1 A1, standard Transformers causal LM loss, PEFT LoRA, standard TRL sigmoid DPO. Project contribution is provenance-aligned fixed-evidence data, reliable demonstrations and natural same-input preference selection, resource-aware training, and common evaluation. AI-assisted engineering used Codex."
+  },
+  "paired_interval_method": {
+    "unit": "question",
+    "metric": "EM difference",
+    "method": "paired percentile bootstrap using the equivalent multinomial counts of fixed, broken and unchanged questions",
+    "resamples": 20000,
+    "seed": 42,
+    "interval_level": 0.95,
+    "scope": "Question sampling variability on the fixed evaluation sets. Training uses one seed."
+  }
+}

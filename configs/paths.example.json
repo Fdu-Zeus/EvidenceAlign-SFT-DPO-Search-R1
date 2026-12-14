@@ -1,0 +1,4 @@
+{
+  "archive": "/absolute/path/to/search-archive",
+  "model": "/absolute/path/to/global_step_1005"
+}
